@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Student Registration System</h1>
+
+    <form action="crud.php" method="POST">
+
+        <label for="id">Student ID</label>
+        <input type="number" min="1" id="id" name="id">
+
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname">
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password">
+        <label for="phone">phone</label>
+        <input type="phone" id="phone" name="phone">
+
+        <div class="buttons">
+
+            <button type="submit" name="action" value="createstd">
+                Insert
+            </button>
+
+            <button type="submit" name="action" value="updatestd">
+                Update
+            </button>
+
+            <button type="submit" name="action" value="deleteone" formnovalidate>
+                Delete
+            </button>
+
+            <button type="submit" name="action" value="readone" formnovalidate>
+                Find
+            </button>
+            <button type="submit" name="action" value="readname" formnovalidate>
+                Find by name
+            </button>
+            <button type="submit" name="action" value="readall" formnovalidate>
+                Read All
+            </button>
+            <button type="submit" name="action" value="count" formnovalidate>
+                Count Students
+            </button>
+
+        </div>
+
+    </form>
+
+    <h2>Students</h2>
+
+    <iframe src="table.php" title="Students table"></iframe>
+
+</body>
+
+</html>
